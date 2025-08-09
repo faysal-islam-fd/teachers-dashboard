@@ -1,0 +1,68 @@
+import type { TutoringRequest, Student } from '../types';
+
+export const tutoringRequests: TutoringRequest[] = [
+  {
+    id: '1',
+    studentId: '3',
+    studentName: 'Zara Islam',
+    phoneNumber: '+880 1912-345678',
+    subject: 'Physics',
+    requestDate: '2024-01-25',
+    status: 'pending',
+    selectedDate: '2024-02-02',
+    selectedSlot: '6:00 PM',
+    selectedMonth: 'February 2024',
+    learningGoals: 'Needs help with advanced physics topics and exam preparation.',
+  },
+  {
+    id: '2',
+    studentId: '4',
+    studentName: 'Omar Ali',
+    phoneNumber: '+880 1612-345678',
+    subject: 'Mathematics',
+    requestDate: '2024-01-26',
+    status: 'pending',
+    selectedDate: '2024-02-03',
+    selectedSlot: '5:00 PM',
+    selectedMonth: 'February 2024',
+    learningGoals: 'Strengthen basics and improve understanding of fractions.',
+  },
+  {
+    id: '3',
+    studentId: '6',
+    studentName: 'Rahul Das',
+    phoneNumber: '+880 1412-345678',
+    subject: 'English',
+    requestDate: '2024-01-27',
+    status: 'pending',
+    selectedDate: '2024-02-04',
+    selectedSlot: '7:00 PM',
+    selectedMonth: 'February 2024',
+    learningGoals: 'Improve grammar and writing skills for upcoming exams.',
+  },
+];
+
+export const currentStudents: Student[] = [
+  {
+    id: '1',
+    name: 'Ahmed Khan',
+    phoneNumber: '+880 1712-345678',
+    subjects: ['Mathematics', 'Physics'],
+    selectedMonth: 'January 2024',
+    selectedDate: '2024-01-15',
+    selectedSlot: '6:00 PM',
+    learningGoals: 'Strengthen algebra and mechanics.',
+    status: 'active',
+  },
+  {
+    id: '2',
+    name: 'Fatima Rahman',
+    phoneNumber: '+880 1812-345678',
+    subjects: ['English', 'Mathematics'],
+    selectedMonth: 'January 2024',
+    selectedDate: '2024-01-20',
+    selectedSlot: '5:00 PM',
+    learningGoals: 'Improve grammar and composition.',
+    status: 'active',
+  },
+];
